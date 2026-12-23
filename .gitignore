@@ -1,0 +1,5 @@
+# TV pairing key: secret
+tv.json
+# Personal settings: start from a file in examples/
+tv-clamshell.conf
+.DS_Store
